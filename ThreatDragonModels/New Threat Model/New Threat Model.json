@@ -1,0 +1,21 @@
+{
+  "version": "2.6.2",
+  "release_version": "yes",
+  "released_at": "2026-12-31",
+  "summary": {
+    "title": "New Threat Model",
+    "owner": "m e",
+    "description": "nothing",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 0,
+    "reviewer": "n o",
+    "threatTop": 0
+  }
+}
